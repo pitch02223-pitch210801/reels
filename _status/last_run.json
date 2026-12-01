@@ -1,10 +1,6 @@
 {
-  "mode": "publish",
+  "mode": "refresh",
   "ok": true,
-  "permalink": "https://www.instagram.com/reel/DgWn_RUtqhs/",
-  "media_id": "18117997430273557",
-  "video": "info_reel_32.mp4",
-  "cover": "cover_info_32.jpg",
-  "caption_file": "caption_info_32.txt",
-  "run_url": "https://github.com/pitch02223-pitch210801/reels/actions/runs/46357923499"
+  "expires_in": 5183999,
+  "run_url": "https://github.com/pitch02223-pitch210801/reels/actions/runs/46734095788"
 }
