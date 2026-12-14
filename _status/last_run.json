@@ -1,6 +1,6 @@
 {
   "mode": "publish",
   "ok": false,
-  "error": "컨테이너 생성 실패: {\"error\": {\"message\": \"An unknown error has occurred.\", \"type\": \"OAuthException\", \"code\": 1, \"fbtrace_id\": \"AYRX5CMM4ZRHVChaAjNYek7\"}}",
-  "run_url": "https://github.com/pitch02223-pitch210801/reels/actions/runs/49219235930"
+  "error": "컨테이너 생성 실패: {\"error\": {\"message\": \"An unknown error has occurred.\", \"type\": \"OAuthException\", \"code\": 1, \"fbtrace_id\": \"AllYKgcT-Dme41pL8C7JlkQ\"}}",
+  "run_url": "https://github.com/pitch02223-pitch210801/reels/actions/runs/49220549686"
 }
