@@ -1,10 +1,17 @@
 {
-  "mode": "publish",
+  "mode": "carousel",
   "ok": true,
-  "permalink": "https://www.instagram.com/reel/DheSRkttvK-/",
-  "media_id": "17869108803694531",
-  "video": "greencafe_reel.mp4",
-  "cover": "cover_greencafe.jpg",
-  "caption_file": "caption_greencafe_reel.txt",
-  "run_url": "https://github.com/pitch02223-pitch210801/reels/actions/runs/52199825494"
+  "permalink": "https://www.instagram.com/p/DheUA03lydI/",
+  "media_id": "18036336923688006",
+  "images": [
+    "tm/01.jpg",
+    "tm/02.jpg",
+    "tm/03.jpg",
+    "tm/04.jpg",
+    "tm/05.jpg",
+    "tm/06.jpg",
+    "tm/07.jpg"
+  ],
+  "caption_file": "caption_tomini.txt",
+  "run_url": "https://github.com/pitch02223-pitch210801/reels/actions/runs/52201686388"
 }
